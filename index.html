@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Cup 2026 Fan Shop — Merch for All 48 Teams</title>
+  <meta name="description" content="Find jerseys, hats, socks, scarves and more for every team at the 2026 FIFA World Cup." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚽ World Cup 2026 Fan Shop</h1>
+    <p>Pick your team — jerseys, hats, socks &amp; more for all 48 qualified nations</p>
+  </header>
+
+  <main>
+    <div class="search-wrap">
+      <input
+        id="country-search"
+        type="search"
+        placeholder="Type a country, e.g. Argentina…"
+        autocomplete="off"
+        autofocus
+      />
+    </div>
+
+    <div id="country-grid"></div>
+
+    <section id="results" hidden>
+      <h2 id="results-title"></h2>
+      <div id="merch-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    Product links go to Amazon search results. Not affiliated with FIFA.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

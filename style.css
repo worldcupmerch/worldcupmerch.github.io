@@ -1,0 +1,154 @@
+:root {
+  --bg: #0d1321;
+  --panel: #1a2238;
+  --panel-hover: #233054;
+  --accent: #f4c430;
+  --text: #f1f3f7;
+  --text-dim: #9aa5bd;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  text-align: center;
+  padding: 48px 16px 24px;
+  background: linear-gradient(180deg, #16213e 0%, var(--bg) 100%);
+}
+
+header h1 {
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+}
+
+header p {
+  color: var(--text-dim);
+  margin-top: 8px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px 64px;
+}
+
+.search-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0 32px;
+}
+
+#country-search {
+  width: min(480px, 100%);
+  padding: 14px 20px;
+  font-size: 1.05rem;
+  border: 2px solid var(--panel-hover);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  outline: none;
+}
+
+#country-search:focus {
+  border-color: var(--accent);
+}
+
+#country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.country-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--panel);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.country-chip:hover {
+  background: var(--panel-hover);
+  border-color: var(--accent);
+}
+
+.chip-flag {
+  font-size: 1.4rem;
+}
+
+.no-match {
+  color: var(--text-dim);
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 24px;
+}
+
+#results {
+  margin-top: 48px;
+}
+
+#results-title {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+#merch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.merch-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 16px;
+  background: var(--panel);
+  border: 1px solid var(--panel-hover);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.merch-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.merch-icon {
+  font-size: 2.4rem;
+}
+
+.merch-label {
+  font-weight: 600;
+}
+
+.merch-cta {
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+footer {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  padding: 24px 16px 40px;
+}
